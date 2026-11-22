@@ -1,0 +1,28 @@
+{
+  "project": "Sevenky Q-RESILIENCE",
+  "version": "0.2",
+  "source": "ADB Quantum Approaches to Joint-Loss Modelling for Natural Catastrophe Risk, supplied PDF (7 pages)",
+  "sampling_budget_definition": "N independent three-year paths per replicate",
+  "methods": [
+    "mc",
+    "sobol",
+    "stratified",
+    "importance",
+    "tt_guided"
+  ],
+  "scenario": "all",
+  "samples_per_replicate": 16384,
+  "replicates": 32,
+  "seed": 20261121,
+  "tt_rank": 2,
+  "python": "3.12.14",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "notes": [
+    "All code is classical CPU code, including TT-SVD; no quantum circuit or quantum hardware.",
+    "TT-guided estimator uses exact p/q importance weights; TT compression affects variance, not asymptotic unbiasedness.",
+    "Two-country exact model is not evidence of improved scaling to large portfolios.",
+    "Rare-event metrics require larger replication budgets for reliable comparative claims."
+  ]
+}
